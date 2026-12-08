@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Matt Creonte · Projects</title>
+<meta name="description" content="Matt Creonte's homepage: things I've built, including Ballpark, a daily sports trivia game, and a Catan board randomizer.">
+<meta property="og:title" content="Matt Creonte · Projects">
+<meta property="og:description" content="Things I've built: Ballpark (daily sports trivia) and a Catan board randomizer.">
+<meta property="og:url" content="https://fusedviews.com">
+<meta name="theme-color" content="#09090B">
+<link rel="canonical" href="https://fusedviews.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#09090B;--card:#17131F;--raise:#1F1929;--pri:#6D28D9;--ember:#F97316;--ink:#F4F1FA;--mute:#A39AB5;--line:#30273D}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Inter,system-ui,sans-serif;min-height:100vh}
+.wrap{max-width:880px;margin:0 auto;padding:72px max(5vw,20px,env(safe-area-inset-left,0px)) 56px}
+.eyebrow{margin:0;font-size:13px;font-weight:800;letter-spacing:.16em;color:var(--ember)}
+h1{margin:10px 0 0;font:900 clamp(64px,13vw,124px)/.88 "Big Shoulders Display",Impact,sans-serif;letter-spacing:-.01em}
+.lede{margin:18px 0 0;max-width:46ch;color:var(--mute);font-size:19px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:52px}
+a.card{display:flex;flex-direction:column;gap:14px;min-width:0;padding:26px 26px 24px;border:1px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);text-decoration:none;transition:border-color .15s,transform .15s}
+a.card:hover{border-color:var(--ember);transform:translateY(-2px)}
+a.card:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
+.art{height:150px;border-radius:12px;background:var(--raise);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.card h2{margin:0;font:900 40px/1 "Big Shoulders Display",Impact,sans-serif}
+.card p{margin:0;color:var(--mute);font-size:16px}
+.go{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:600;color:var(--mute);border-top:1px solid var(--line);padding-top:14px}
+.go b{color:var(--ember);font-weight:800}
+.sq{display:flex;gap:6px}
+.sq i{width:22px;height:22px;border-radius:5px}
+.hex{width:150px;height:130px}
+footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media (prefers-reduced-motion:reduce){a.card{transition:none}a.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="eyebrow">HOMEPAGE &amp; PROJECTS</p>
+  <h1>Matt Creonte</h1>
+  <p class="lede">A home for the things I build. Small games and tools, made for fun and for friends.</p>
+
+  <div class="grid">
+    <a class="card" href="https://ballpark.fusedviews.com">
+      <div class="art" aria-hidden="true">
+        <div style="display:flex;flex-direction:column;align-items:center;gap:12px">
+          <span style="font:900 54px/1 'Big Shoulders Display',Impact,sans-serif;color:var(--ember)">8,400</span>
+          <div class="sq"><i style="background:#22C55E"></i><i style="background:#22C55E"></i><i style="background:#EAB308"></i><i style="background:#22C55E"></i><i style="background:#F97316"></i><i style="background:#22C55E"></i><i style="background:#EAB308"></i></div>
+        </div>
+      </div>
+      <h2>Ballpark</h2>
+      <p>A daily sports trivia game. 10 sports numbers nobody knows exactly. Guess close, score up to 10,000, and see if you know ball.</p>
+      <div class="go"><span>ballpark.fusedviews.com</span><b>Play →</b></div>
+    </a>
+
+    <a class="card" href="https://catan.fusedviews.com">
+      <div class="art" aria-hidden="true">
+        <svg class="hex" viewBox="0 0 150 130">
+          <g stroke="#09090B" stroke-width="3">
+            <polygon points="45,15 60,6 75,15 75,33 60,42 45,33" fill="#4D7C0F"/>
+            <polygon points="75,15 90,6 105,15 105,33 90,42 75,33" fill="#B45309"/>
+            <polygon points="30,42 45,33 60,42 60,60 45,69 30,60" fill="#A3A3A3"/>
+            <polygon points="60,42 75,33 90,42 90,60 75,69 60,60" fill="#EAB308"/>
+            <polygon points="90,42 105,33 120,42 120,60 105,69 90,60" fill="#15803D"/>
+            <polygon points="45,69 60,60 75,69 75,87 60,96 45,87" fill="#D6C29A"/>
+            <polygon points="75,69 90,60 105,69 105,87 90,96 75,87" fill="#4D7C0F"/>
+            <polygon points="60,96 75,87 90,96 90,114 75,123 60,114" fill="#B45309"/>
+          </g>
+        </svg>
+      </div>
+      <h2>Catan Randomizer</h2>
+      <p>Randomize a Settlers of Catan board setup in one tap, with an Extendo option for bigger games.</p>
+      <div class="go"><span>catan.fusedviews.com</span><b>Open →</b></div>
+    </a>
+  </div>
+
+  <footer>© 2026 Matt Creonte · fusedviews.com</footer>
+</main>
+</body>
+</html>
